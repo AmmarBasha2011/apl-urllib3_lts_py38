@@ -1,0 +1,20 @@
+{
+  "name": "urllib3_lts_py38",
+  "package": "urllib3-lts-py38",
+  "version": "1.0.0",
+  "title": "مكتبة urllib3_lts_py38 — مكتبة urllib3 للغة APL للغة APL",
+  "description": "مكتبة urllib3 للغة APL. كلمات عربية للغة APL تلف حزمة urllib3.",
+  "entry": "urllib3_lts_py38_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urllib3-lts-py38"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urllib3_lts_py38"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urllib3_lts_py38"
+}
