@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة urllib3_lts_py38 للغة APL
 
 مكتبة urllib3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `urllib3`.
